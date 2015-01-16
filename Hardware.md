@@ -25,6 +25,7 @@ This page lists electronics hardware used for Aries.
     * [Dynamixels?](http://www.trossenrobotics.com/robot-servos) 
       * < $100 for Ax series ( less than 20kg-cm of stall torque )
       * $200 - $300 for Rx or Mx series ( 20kg-cm to 100kg-cm of stall torque )
+    * [Pololu?](https://www.pololu.com/category/22/motors-and-gearboxes)
   * Dumper
     * Need new motor
   * Conveyor belt drive
