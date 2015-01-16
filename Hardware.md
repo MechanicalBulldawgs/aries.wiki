@@ -32,6 +32,7 @@ This page lists electronics hardware used for Aries.
     * Need new motor
   * Conveyor belt tilt
     * Need new motor
+
 ## Other Hardware
 * Beacon Options
   * Bright LED
