@@ -1,6 +1,5 @@
-# Hardware
 This page lists electronics hardware used for Aries.
-## Robot Hardware
+### Robot Hardware
 * Sensors
   * LIDAR
     * [Hokuyo scanning range finders](https://www.hokuyo-aut.jp/02sensor/index.html#scanner)
@@ -33,7 +32,7 @@ This page lists electronics hardware used for Aries.
   * Conveyor belt tilt
     * Need new motor
 
-## Other Hardware
+### Other Hardware
 * Beacon Options
   * Bright LED
   * Bright Fabric
