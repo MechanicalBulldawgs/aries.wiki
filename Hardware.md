@@ -1,6 +1,5 @@
 # Hardware
 This page lists electronics hardware used for Aries.
-
 ## Robot Hardware
 * Sensors
   * LIDAR
@@ -11,7 +10,6 @@ This page lists electronics hardware used for Aries.
   * Camera
     * Infrared?
     * RGB?
-
 * On-Board Processing
   * [ODROID-C1](http://www.hardkernel.com/main/products/prdt_info.php)
     * Price: $35.00
@@ -21,7 +19,6 @@ This page lists electronics hardware used for Aries.
     * Micro SD Cards
       * Have: 8GB x2
   * Off-the-shelf device to measure battery usage
-
 * Motors/Motor Controllers
   * Drivetrain
     * Figure out necessary torque for drivetrain, get something for about double the specs
@@ -35,9 +32,7 @@ This page lists electronics hardware used for Aries.
     * Need new motor
   * Conveyor belt tilt
     * Need new motor
-
 ## Other Hardware
-
 * Beacon Options
   * Bright LED
   * Bright Fabric
