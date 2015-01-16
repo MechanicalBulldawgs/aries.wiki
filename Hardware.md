@@ -12,11 +12,16 @@ This page lists electronics hardware used for Aries.
     * Infrared?
     * RGB?
 
-* On-Board Processing 
+* On-Board Processing
   * [ODROID-C1](http://www.hardkernel.com/main/products/prdt_info.php)
     * Price: $35.00
     * HDMI Cable (Micro, Type D)
       * Price: $5.70
+    * eMMC Card
+    * Micro SD Cards
+      * Have: 8GB x2
+  * Off-the-shelf device to measure battery usage
+
 * Motors/Motor Controllers
   * Drivetrain
     * Figure out necessary torque for drivetrain, get something for about double the specs
@@ -24,6 +29,16 @@ This page lists electronics hardware used for Aries.
     * [Dynamixels?](http://www.trossenrobotics.com/robot-servos) 
       * < $100 for Ax series ( less than 20kg-cm of stall torque )
       * $200 - $300 for Rx or Mx series ( 20kg-cm to 100kg-cm of stall torque )
-    
+  * Dumper
+    * Need new motor
+  * Conveyor belt drive
+    * Need new motor
+  * Conveyor belt tilt
+    * Need new motor
 
 ## Other Hardware
+
+* Beacon Options
+  * Bright LED
+  * Bright Fabric
+  * Infrared Omitter 
