@@ -30,7 +30,8 @@ This page lists electronics hardware used for Aries.
     * [AX-12A Dynamixel Servo Motors](http://www.trossenrobotics.com/dynamixel-ax-12-robot-actuator.aspx)
   * Conveyor belt tilt
     * [AX-12A Dynamixel Servo Motors](http://www.trossenrobotics.com/dynamixel-ax-12-robot-actuator.aspx)
-* [6.6 Ah, 11.1V Li-Ion Battery](http://www.batteryspace.com/customizeli-ion18650battery111v66ah18650x97326whwithpcb-1.aspx)
+* Battery
+  * [6.6 Ah, 11.1V Li-Ion Battery](http://www.batteryspace.com/customizeli-ion18650battery111v66ah18650x97326whwithpcb-1.aspx)
   * [11.1V Li-Ion Battery Charger](http://www.batteryspace.com/smartcharger15afor111vli-ionpolymerrechargeablebatterypackwithtrail-techmaleplug.aspx)
 
 ### Other Hardware
