@@ -2,36 +2,36 @@ This page lists electronics hardware used for Aries.
 ### Robot Hardware
 * Sensors
   * LIDAR
-    * [Hokuyo scanning range finders](https://www.hokuyo-aut.jp/02sensor/index.html#scanner)
-       * 2m to 5.6m range price: $1300.00
-       * 0.06m to 20m range price: $3500.00
-  * Accelerometer, IMU, etc. 
+    * [Hokuyo UST-20LX Scanning Laser Rangefinder
+](http://www.hokuyo-aut.jp/02sensor/07scanner/ust_10lx_20lx.html)
+      * Range: 0.06m to 20m
+    * [Hokuyo URG-04LX-UG01 Scanning Laser Rangefinder
+](http://www.hokuyo-aut.jp/02sensor/07scanner/urg_04lx_ug01.html)
+      * Range: 0.02m to 5.6m 
+  * Accelerometer, IMU, etc.
+  * [DFRobot 50A Current Sensor (AC/DC)](http://www.robotshop.com/en/dfrobot-50a-current-sensor-ac-dc.html) 
   * Camera
     * Infrared?
     * RGB?
 * On-Board Processing
   * [ODROID-C1](http://www.hardkernel.com/main/products/prdt_info.php)
-    * Price: $35.00
-    * HDMI Cable (Micro, Type D)
-      * Price: $5.70
-    * eMMC Card
+    * [HDMI Cable (type D)](http://www.hardkernel.com/main/products/prdt_info.php?g_code=G134112057897)
+    * [16 GB eMMC Module C1 Linux](http://www.hardkernel.com/main/products/prdt_info.php?g_code=G141628512698)
     * Micro SD Cards
       * Have: 8GB x2
-  * Off-the-shelf device to measure battery usage
+    * [WiFi Module](http://www.hardkernel.com/main/products/prdt_info.php?g_code=G137447734369) 
+    * [5V/2A Power Supply](http://www.hardkernel.com/main/products/prdt_info.php?g_code=G134111972476)
 * Motors/Motor Controllers
   * Drivetrain
-    * Figure out necessary torque for drivetrain, get something for about double the specs
-    * want encoding
-    * [Dynamixels?](http://www.trossenrobotics.com/robot-servos) 
-      * < $100 for Ax series ( less than 20kg-cm of stall torque )
-      * $200 - $300 for Rx or Mx series ( 20kg-cm to 100kg-cm of stall torque )
-    * [Pololu?](https://www.pololu.com/category/22/motors-and-gearboxes)
+    * VEX Motors from 2014 Robot
   * Dumper
-    * Need new motor
+    * [AX-12A Dynamixel Servo Motors](http://www.trossenrobotics.com/dynamixel-ax-12-robot-actuator.aspx)
   * Conveyor belt drive
-    * Need new motor
+    * [AX-12A Dynamixel Servo Motors](http://www.trossenrobotics.com/dynamixel-ax-12-robot-actuator.aspx)
   * Conveyor belt tilt
-    * Need new motor
+    * [AX-12A Dynamixel Servo Motors](http://www.trossenrobotics.com/dynamixel-ax-12-robot-actuator.aspx)
+* [6.6 Ah, 11.1V Li-Ion Battery](http://www.batteryspace.com/customizeli-ion18650battery111v66ah18650x97326whwithpcb-1.aspx)
+  * [11.1V Li-Ion Battery Charger](http://www.batteryspace.com/smartcharger15afor111vli-ionpolymerrechargeablebatterypackwithtrail-techmaleplug.aspx)
 
 ### Other Hardware
 * Beacon Options
