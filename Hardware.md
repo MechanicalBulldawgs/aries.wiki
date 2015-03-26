@@ -5,8 +5,7 @@ This page lists electronics hardware used for Aries.
     * [Hokuyo UST-20LX Scanning Laser Rangefinder
 ](http://www.hokuyo-aut.jp/02sensor/07scanner/ust_10lx_20lx.html)
       * Range: 0.06m to 20m
-    * [TIM551 SICK LIDAR]
-](https://www.mysick.com/ecat.aspx?go=FinderSearch&Cat=GUS&At=Fa&Cult=English&FamilyID=344&Category=Produktfinder&Selections=86871)
+    * [TIM551 SICK LIDAR](https://www.mysick.com/ecat.aspx?go=FinderSearch&Cat=GUS&At=Fa&Cult=English&FamilyID=344&Category=Produktfinder&Selections=86871)
       * Range: up to 10m 
   * Accelerometer, IMU, etc.
   * [DFRobot 50A Current Sensor (AC/DC)](http://www.robotshop.com/en/dfrobot-50a-current-sensor-ac-dc.html) 
