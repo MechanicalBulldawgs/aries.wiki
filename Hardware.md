@@ -19,16 +19,17 @@ This page lists electronics hardware used for Aries.
     * [5V/2A Power Supply](http://www.hardkernel.com/main/products/prdt_info.php?g_code=G134111972476)
 * Motors/Motor Controllers
   * Drivetrain
-    * VEX Motors from 2014 Robot
+    * VEXPro Motor Controller
   * Dumper
-    * [AX-12A Dynamixel Servo Motors](http://www.trossenrobotics.com/dynamixel-ax-12-robot-actuator.aspx)
+    * VEXPro Motor Controller
   * Conveyor belt drive
-    * [AX-12A Dynamixel Servo Motors](http://www.trossenrobotics.com/dynamixel-ax-12-robot-actuator.aspx)
+    * VEXPro Motor Controller
   * Conveyor belt tilt
-    * [AX-12A Dynamixel Servo Motors](http://www.trossenrobotics.com/dynamixel-ax-12-robot-actuator.aspx)
+    * VEXPro Motor Controller
+  * LIDAR Pivot Servo
+    * Dynamixel AX-12
 * Battery
-  * [6.6 Ah, 11.1V Li-Ion Battery](http://www.batteryspace.com/customizeli-ion18650battery111v66ah18650x97326whwithpcb-1.aspx)
-  * [11.1V Li-Ion Battery Charger](http://www.batteryspace.com/smartcharger15afor111vli-ionpolymerrechargeablebatterypackwithtrail-techmaleplug.aspx)
+  * Turnigy nano-tech 8400mah 3S 40-80C Lipo Pack
 
 ### Other Hardware
 * Beacon Options
