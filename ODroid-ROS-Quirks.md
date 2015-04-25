@@ -9,4 +9,4 @@ ros-indigo-xacro
 
 
 ### catkin_make
-When making the catkin workspace on the ODroid is, you'll need to use the optional -j# flag to limit the number of parallel builds, as the ODroid just can't handle them well. Replace # with the number of simultaneous processes.
+When making the catkin workspace on the ODroid, you'll need to use the optional -j# flag to limit the number of parallel builds, as the ODroid just can't handle them well. Replace # with the number of simultaneous processes.
