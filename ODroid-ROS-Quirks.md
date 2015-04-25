@@ -1,10 +1,10 @@
 ### Dependencies
 Since the ROS installation on the ODroid isn't the full install, there are a few extra dependencies that are needed to get it to run.
 
-ros-indigo-diagnostic-updater
+ros-indigo-diagnostic-updater  
 ros-indigo-driver-base
 
-sick-tim:
+sick-tim:  
 ros-indigo-xacro
 
 
